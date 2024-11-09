@@ -4,7 +4,7 @@
 
 ### 请求参数
 
-**接口地址：** `https://service.iiilab.com/openapi/post`
+**接口地址：** `https://service.iiilab.com/openapi/extract`
 
 **请求方式：** `POST`
 
