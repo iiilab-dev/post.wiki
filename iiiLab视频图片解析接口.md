@@ -176,7 +176,7 @@ url|要解析的帖子页面地址|不可空|`https://weibo.com/detail/483059103
 
 ```
 {
-    "message": "clientId和clientSecret不匹配"
+    "message": "链接格式错误"
 }
 ```
 
