@@ -1,4 +1,4 @@
-### 使用fetch用iiiLab视频图片解析接口示例
+### 使用fetch用[iiiLab视频图片解析接口](iiiLab视频图片解析接口)示例
 
 ```JavaScript
 const EXTRACT_API = 'https://service.iiilab.com/openapi/extract';
