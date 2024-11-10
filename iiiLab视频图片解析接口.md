@@ -2,7 +2,7 @@
 
 > API基于REST架构设计。API具有结构清晰的面向资源的URL，接收JSON格式的请求体，返回JSON格式的响应，并使用标准的HTTP响应状态码。
 
-👉 各语言调用接口示例: &ensp; [JavaScript和Node.js](JavaScript和Node.js语言调用接口示例) &ensp; [Python](Python语言调用接口示例) &ensp; [PHP](PHP语言调用接口示例) &ensp; [Java](Java语言调用接口示例)  
+各语言调用接口示例: &ensp; [JavaScript和Node.js](JavaScript和Node.js语言调用接口示例) &ensp; [Python](Python语言调用接口示例) &ensp; [PHP](PHP语言调用接口示例) &ensp; [Java](Java语言调用接口示例)  
 
 
 ### 请求参数
