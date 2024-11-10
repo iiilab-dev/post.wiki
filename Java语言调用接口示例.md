@@ -2,7 +2,7 @@
 
 > 💡 Java版本示例由AI生成，未做测试，仅供参考
 
-```
+```Java
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
