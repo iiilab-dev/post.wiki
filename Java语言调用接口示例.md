@@ -1,5 +1,7 @@
 ### 使用`java.net.http`调用[iiiLab视频图片解析接口](iiiLab视频图片解析接口)示例
 
+> 💡 Java版本示例由AI生成，未做测试，仅供参考
+
 ```
 import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
@@ -48,5 +50,3 @@ public class ApiExample {
     }
 }
 ```
-
-> 💡 Java版本示例由AI生成，未做测试，仅供参考
