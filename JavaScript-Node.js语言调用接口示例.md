@@ -3,18 +3,6 @@
 ```JavaScript
 const EXTRACT_API = 'https://service.iiilab.com/openapi/extract';
 
-const options = {
-  method: 'POST',
-  headers: {
-    'Content-Type': 'application/json',
-    'x-client-id': 'YOUR_CLIENT_ID',
-    'x-client-secret': 'YOUR_CLIENT_SECRET'
-  },
-  body: JSON.stringify({
-    url: 'https://weibo.com/detail/4830591038789274'
-  })
-};
-
 try {
   const res = await fetch(EXTRACT_API, {
     method: 'POST',
