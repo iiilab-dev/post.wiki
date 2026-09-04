@@ -1,3 +1,5 @@
+> ❗ **本页描述的是 iiiLab 老版本接口。** 2026 年 9 月起，iiiLab 视频解析接口业务已由 [SnapAny 开发者平台](https://platform.snapany.com/zh) 承接：老接口继续可用、长期保留，现有代码无需改动，但本 Wiki 不再更新。推荐升级到 SnapAny 新版接口 👉 **[单个帖子提取](https://platform.snapany.com/zh/docs/extract-post)**（[全部文档](https://platform.snapany.com/zh/docs)）。
+
 此接口为通用视频图片解析接口，支持解析**1000+境内外**网站视频、图片、音频。
 
 > API基于REST架构设计。API具有结构清晰的面向资源的URL，接收JSON格式的请求体，返回JSON格式的响应，并使用标准的HTTP响应状态码。

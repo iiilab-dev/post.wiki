@@ -1,3 +1,5 @@
+> ❗ 本示例调用的是 iiiLab 老版本接口（继续可用、长期保留）。推荐升级到 SnapAny 新版接口 👉 [单个帖子提取](https://platform.snapany.com/zh/docs/extract-post)。
+
 ### 使用`java.net.http`调用[iiiLab视频图片解析接口](iiiLab视频图片解析接口)示例
 
 > 💡 Java版本示例由AI生成，未做测试，仅供参考
